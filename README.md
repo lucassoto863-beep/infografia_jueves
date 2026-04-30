@@ -1,4 +1,4 @@
-# React + TypeScript + Vite
+# Proyecto ruben ballon do'r
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
